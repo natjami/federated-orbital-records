@@ -1,0 +1,23 @@
+[project]
+name = "federated-orbital-records"
+authors = []
+description = ""
+telemetry = true
+requirements = []
+cache_dir = "/home/runner/workspace/federated-orbital-records/./.requirements"
+boot_contracts = ["pox", "costs-v2", "bns"]
+[contracts.federated-orbital-records]
+path = "contracts/federated-orbital-records.clar"
+
+[repl]
+costs_version = 2
+parser_version = 2
+
+[repl.analysis]
+passes = ["check_checker"]
+
+[repl.analysis.check_checker]
+strict = false
+trusted_sender = false
+trusted_caller = false
+callee_filter = false
